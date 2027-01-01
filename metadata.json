@@ -1,0 +1,6 @@
+{
+  "name": "Nikon D60 Guide",
+  "description": "Interactive manual mode simulator, mode dial walkthrough, and beginner photography guide specifically tailored for the Nikon D60 DSLR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
