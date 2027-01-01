@@ -327,12 +327,12 @@ export const OccasionsGuide: React.FC<OccasionsGuideProps> = ({ onLaunchSimulato
         <div className="lg:col-span-6 space-y-5">
           {/* Interactive Auto Mistake vs Fixed Photo Card */}
           <div className="rounded-xl border border-line bg-surface overflow-hidden">
-            <div className="flex items-center justify-between px-4 py-3 border-b border-line gap-3">
+            <div className="flex flex-wrap items-center justify-between px-4 py-3 border-b border-line gap-2">
               <div className="flex items-center gap-1 p-0.5 bg-canvas-subtle rounded-md">
                 <button
                   type="button"
                   onClick={() => setPreviewMode('mistake')}
-                  className={`px-3 py-1 text-xs font-medium rounded transition-colors cursor-pointer whitespace-nowrap ${
+                  className={`px-2.5 sm:px-3 py-1.5 text-xs font-medium rounded transition-colors cursor-pointer whitespace-nowrap ${
                     previewMode === 'mistake' ? 'bg-surface text-ink shadow-sm' : 'text-ink-muted hover:text-ink'
                   }`}
                 >
@@ -341,7 +341,7 @@ export const OccasionsGuide: React.FC<OccasionsGuideProps> = ({ onLaunchSimulato
                 <button
                   type="button"
                   onClick={() => setPreviewMode('fixed')}
-                  className={`px-3 py-1 text-xs font-medium rounded transition-colors cursor-pointer whitespace-nowrap ${
+                  className={`px-2.5 sm:px-3 py-1.5 text-xs font-medium rounded transition-colors cursor-pointer whitespace-nowrap ${
                     previewMode === 'fixed' ? 'bg-surface text-ink shadow-sm' : 'text-ink-muted hover:text-ink'
                   }`}
                 >

@@ -190,7 +190,7 @@ export const D60ButtonMap: React.FC = () => {
                   type="button"
                   onClick={() => setActiveId(pin.id)}
                   aria-label={`Inspect ${pin.name}`}
-                  className={`absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full font-mono text-xs font-semibold flex items-center justify-center transition-transform cursor-pointer focus-visible:outline-2 focus-visible:outline-ink ${
+                  className={`absolute -translate-x-1/2 -translate-y-1/2 w-6 h-6 sm:w-8 sm:h-8 rounded-full font-mono text-[11px] sm:text-xs font-semibold flex items-center justify-center transition-transform cursor-pointer focus-visible:outline-2 focus-visible:outline-ink ${
                     isSelected
                       ? 'bg-nikon text-ink scale-115 shadow-md ring-2 ring-white'
                       : 'bg-white text-ink border border-ink/25 shadow-sm hover:scale-105'

@@ -1,3 +1,13 @@
+import scenePortraitImg from '../assets/images/scene_portrait_park_1798785486481.jpg';
+import sceneActionImg from '../assets/images/scene_action_cyclist_1798785488151.jpg';
+import sceneLandscapeImg from '../assets/images/scene_landscape_lake_1798785487157.jpg';
+import sceneNightImg from '../assets/images/scene_night_cafe_1798785488049.jpg';
+import occasionHallImg from '../assets/images/occasion_hall_tubelights_1798786658048.jpg';
+import occasionGreeneryImg from '../assets/images/occasion_outside_greenery_1798786658409.jpg';
+import occasionIndoorHomeImg from '../assets/images/occasion_indoor_home_1798786658980.jpg';
+import occasionKidsInsideImg from '../assets/images/occasion_kids_inside_1798786659612.jpg';
+import occasionKidsOutsideImg from '../assets/images/occasion_kids_outside_1798786659248.jpg';
+
 export type ShootingMode = 'AUTO' | 'P' | 'S' | 'A' | 'M';
 
 export interface ScenePreset {
@@ -96,7 +106,7 @@ export const SCENES: ScenePreset[] = [
     id: 'portrait',
     title: 'Park Portrait',
     subtitle: 'Afternoon shade',
-    image: '/src/assets/images/scene_portrait_park_1798785486481.jpg',
+    image: scenePortraitImg,
     alt: 'Young woman smiling in a sunlit botanical park holding a camera',
     targetEV: 11.5,
     idealMode: 'A',
@@ -111,7 +121,7 @@ export const SCENES: ScenePreset[] = [
     id: 'action',
     title: 'Bridge Cyclist',
     subtitle: 'Moving subject',
-    image: '/src/assets/images/scene_action_cyclist_1798785488151.jpg',
+    image: sceneActionImg,
     alt: 'Commuter cyclist riding horizontally across a sunlit city bridge',
     targetEV: 13.5,
     idealMode: 'S',
@@ -126,7 +136,7 @@ export const SCENES: ScenePreset[] = [
     id: 'landscape',
     title: 'Alpine Lake',
     subtitle: 'Golden hour',
-    image: '/src/assets/images/scene_landscape_lake_1798785487157.jpg',
+    image: sceneLandscapeImg,
     alt: 'Calm mountain lake reflecting peaks with foreground granite rocks',
     targetEV: 12.5,
     idealMode: 'A',
@@ -141,7 +151,7 @@ export const SCENES: ScenePreset[] = [
     id: 'night',
     title: 'Evening Cafe',
     subtitle: 'Blue hour low light',
-    image: '/src/assets/images/scene_night_cafe_1798785488049.jpg',
+    image: sceneNightImg,
     alt: 'Warmly lit corner European cafe on wet cobblestones at twilight',
     targetEV: 5.5,
     idealMode: 'M',
@@ -156,7 +166,7 @@ export const SCENES: ScenePreset[] = [
     id: 'hall',
     title: 'Tubelight Hall',
     subtitle: 'Poor fluorescent light',
-    image: '/src/assets/images/occasion_hall_tubelights_1798786658048.jpg',
+    image: occasionHallImg,
     alt: 'Gathering inside a dimly lit large hall with overhead fluorescent tubelights',
     targetEV: 6.5,
     idealMode: 'A',
@@ -171,7 +181,7 @@ export const SCENES: ScenePreset[] = [
     id: 'greenery',
     title: 'Lush Greenery',
     subtitle: 'Bright outdoor park',
-    image: '/src/assets/images/occasion_outside_greenery_1798786658409.jpg',
+    image: occasionGreeneryImg,
     alt: 'Sunlit tropical green garden path surrounded by dense leafy foliage',
     targetEV: 12.5,
     idealMode: 'A',
@@ -186,7 +196,7 @@ export const SCENES: ScenePreset[] = [
     id: 'indoor_home',
     title: 'Indoor Home',
     subtitle: 'Window & room lamp',
-    image: '/src/assets/images/occasion_indoor_home_1798786658980.jpg',
+    image: occasionIndoorHomeImg,
     alt: 'Person reading on a sofa in a cozy living room beside a sunlit window and warm lamp',
     targetEV: 8.5,
     idealMode: 'A',
@@ -201,7 +211,7 @@ export const SCENES: ScenePreset[] = [
     id: 'kids_inside',
     title: 'Kids Indoors',
     subtitle: 'Fast motion, low light',
-    image: '/src/assets/images/occasion_kids_inside_1798786659612.jpg',
+    image: occasionKidsInsideImg,
     alt: 'Two young children jumping and running with a ball inside a living room',
     targetEV: 8.5,
     idealMode: 'S',
@@ -216,7 +226,7 @@ export const SCENES: ScenePreset[] = [
     id: 'kids_outside',
     title: 'Kids Outdoors',
     subtitle: 'Running in sunlight',
-    image: '/src/assets/images/occasion_kids_outside_1798786659248.jpg',
+    image: occasionKidsOutsideImg,
     alt: 'Two children running and playing soccer on a bright green backyard lawn',
     targetEV: 13.5,
     idealMode: 'S',
@@ -817,7 +827,7 @@ export const OCCASIONS: OccasionGuideEntry[] = [
     title: 'Large Hall with Tubelights',
     shortLabel: 'Tubelight Hall',
     difficulty: 'Tricky low light',
-    image: '/src/assets/images/occasion_hall_tubelights_1798786658048.jpg',
+    image: occasionHallImg,
     alt: 'Guests standing and chatting inside a dimly lit community hall under overhead fluorescent tubelights',
     recommendedMode: 'A',
     recommendedModeName: 'A (Aperture Priority)',
@@ -859,7 +869,7 @@ export const OCCASIONS: OccasionGuideEntry[] = [
     title: 'Outside with Greenery',
     shortLabel: 'Greenery',
     difficulty: 'Beginner friendly',
-    image: '/src/assets/images/occasion_outside_greenery_1798786658409.jpg',
+    image: occasionGreeneryImg,
     alt: 'Lush sunlit tropical park pathway surrounded by dense green leaves and ferns',
     recommendedMode: 'A',
     recommendedModeName: 'A (Aperture Priority)',
@@ -901,7 +911,7 @@ export const OCCASIONS: OccasionGuideEntry[] = [
     title: 'Indoor at Home',
     shortLabel: 'Indoor Home',
     difficulty: 'Moderate',
-    image: '/src/assets/images/occasion_indoor_home_1798786658980.jpg',
+    image: occasionIndoorHomeImg,
     alt: 'Person reading on a sofa inside a cozy living room near a sunlit window and warm floor lamp',
     recommendedMode: 'A',
     recommendedModeName: 'A (Aperture Priority)',
@@ -943,7 +953,7 @@ export const OCCASIONS: OccasionGuideEntry[] = [
     title: 'Children Playing Inside House',
     shortLabel: 'Kids Indoors',
     difficulty: 'Hardest everyday shot',
-    image: '/src/assets/images/occasion_kids_inside_1798786659612.jpg',
+    image: occasionKidsInsideImg,
     alt: 'Two young children playfully jumping and running with a ball inside a living room',
     recommendedMode: 'S',
     recommendedModeName: 'S (Shutter Priority)',
@@ -985,7 +995,7 @@ export const OCCASIONS: OccasionGuideEntry[] = [
     title: 'Children Playing Outside House',
     shortLabel: 'Kids Outdoors',
     difficulty: 'Easy & fun',
-    image: '/src/assets/images/occasion_kids_outside_1798786659248.jpg',
+    image: occasionKidsOutsideImg,
     alt: 'Two joyful children running and playing soccer on a green backyard lawn on a sunny afternoon',
     recommendedMode: 'S',
     recommendedModeName: 'S (Shutter Priority)',

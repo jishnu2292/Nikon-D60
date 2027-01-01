@@ -85,7 +85,7 @@ export const ModeDialExplorer: React.FC<ModeDialExplorerProps> = ({ onLaunchSimu
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Interactive Physical Mode Dial Visual */}
         <div className="lg:col-span-5 flex flex-col items-center">
-          <div className="w-full max-w-[360px] rounded-xl border border-line bg-surface p-6 flex flex-col items-center">
+          <div className="w-full max-w-[360px] rounded-xl border border-line bg-surface p-4 sm:p-6 flex flex-col items-center overflow-hidden">
             {/* Fixed white Nikon index marker */}
             <div className="flex flex-col items-center mb-1.5">
               <span className="text-[11px] font-medium text-ink-muted mb-1">Index mark</span>
@@ -93,7 +93,7 @@ export const ModeDialExplorer: React.FC<ModeDialExplorerProps> = ({ onLaunchSimu
             </div>
 
             {/* Rotating Knurled Dial */}
-            <div className="relative w-[268px] h-[268px] rounded-full bg-[#1d1f23] shadow-lg ring-4 ring-[#2e3137] select-none flex items-center justify-center">
+            <div className="relative w-[268px] h-[268px] scale-[0.86] sm:scale-100 origin-center -my-4 sm:my-0 rounded-full bg-[#1d1f23] shadow-lg ring-4 ring-[#2e3137] select-none flex items-center justify-center">
               {/* Outer knurling ticks */}
               <div
                 className="w-full h-full rounded-full relative transition-transform duration-300 ease-out"

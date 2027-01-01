@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Menu, X } from 'lucide-react';
 import { CameraSimulator } from './components/CameraSimulator';
 import { OccasionsGuide } from './components/OccasionsGuide';
 import { ModeDialExplorer } from './components/ModeDialExplorer';
@@ -19,6 +20,7 @@ export default function App() {
   const [mode, setMode] = useState<ShootingMode>('M');
   const [activeChallengeId, setActiveChallengeId] = useState<string | null>(null);
   const [cheatSheetOpen, setCheatSheetOpen] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [completedChallenges, setCompletedChallenges] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
@@ -97,16 +99,58 @@ export default function App() {
             </a>
           </nav>
 
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex items-center gap-2 shrink-0">
             <button
               type="button"
-              onClick={() => setCheatSheetOpen(true)}
-              className="px-4 py-2 text-xs font-medium text-white bg-ink rounded-lg hover:bg-neutral-800 transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-nikon"
+              onClick={() => {
+                setMobileMenuOpen(false);
+                setCheatSheetOpen(true);
+              }}
+              className="px-3.5 sm:px-4 py-2 text-xs font-medium text-white bg-ink rounded-lg hover:bg-neutral-800 transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-nikon"
             >
               Cheat Sheet
             </button>
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+              aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              aria-expanded={mobileMenuOpen}
+              className="md:hidden p-2 rounded-lg text-ink hover:bg-canvas-subtle transition-colors cursor-pointer"
+            >
+              {mobileMenuOpen ? (
+                <X className="w-5 h-5" aria-hidden="true" />
+              ) : (
+                <Menu className="w-5 h-5" aria-hidden="true" />
+              )}
+            </button>
           </div>
         </div>
+
+        {/* Mobile navigation drawer */}
+        {mobileMenuOpen && (
+          <nav
+            aria-label="Mobile sections"
+            className="md:hidden border-t border-line bg-surface px-5 py-3 flex flex-col gap-1"
+          >
+            {[
+              { href: '#occasions', label: 'Common Occasions' },
+              { href: '#simulator', label: 'Live Simulator' },
+              { href: '#modes', label: 'Mode Dial' },
+              { href: '#controls', label: 'Camera Controls' },
+              { href: '#basics', label: 'Basic Settings' },
+              { href: '#challenges', label: 'Practice Challenges' },
+            ].map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => setMobileMenuOpen(false)}
+                className="py-2.5 px-2 rounded-md text-sm font-medium text-ink hover:bg-canvas-subtle transition-colors"
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+        )}
       </header>
 
       <main id="top" className="flex-1 w-full max-w-[1200px] mx-auto px-5 sm:px-8 py-10 sm:py-12 space-y-14">
